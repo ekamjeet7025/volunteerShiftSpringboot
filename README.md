@@ -122,6 +122,15 @@ To check against PostgreSQL, start the app, import `postman/volunteer-shift-hub.
 
 The GitHub Actions workflow does both on every push. It also restarts the app and confirms that the records are still in PostgreSQL. See the **Actions** tab for the results.
 
+### Results (24 December 2026)
+
+| Check | Result |
+|---|---|
+| Automated tests (`VolunteerShiftHubApiTests`) | 9 passed, 0 failed |
+| Postman collection on PostgreSQL 19 | 36 checks passed, 0 failed |
+| Records still present after restarting the app | Confirmed |
+
+
 | Lab requirement | Checked by |
 |---|---|
 | Create, list, retrieve, replace, patch, search | Automated tests and Postman |
